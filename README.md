@@ -1,211 +1,181 @@
 <h1 align="center">Hi 👋, I'm Vishvesh Sharma</h1>
-<h3 align="center">AI/ML Engineer | AI Researcher | Full Stack Developer | Fintech Enthusiast</h3>
+<h3 align="center">AI/ML Engineer · GenAI, Agentic AI, LLMs & RAG · FinTech AI · Researcher</h3>
 
 <p align="center">
-B.Tech CSE (AI & ML) Student at <b>GLS University, Ahmedabad</b><br>
-Passionate about building <b>AI-powered systems, fintech solutions, and intelligent data-driven applications</b>.
+Final-year <b>B.Tech CSE (AI & ML)</b> student at <b>GLS University, Ahmedabad</b> (Class of 2027)<br>
+I build <b>production AI systems for finance</b>, and I do research on <b>deep learning for financial forecasting and vision-language models</b>.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vishvesh-sharma-ai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:sharmavishvesh3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=VishveshSharma2005&style=for-the-badge&color=0A66C2&label=Profile+Views" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 3rd Year **B.Tech CSE (AI & ML)** student  
-- 🤖 Interested in **Artificial Intelligence, Machine Learning, and Fintech**
-- 💻 Building **AI models, full-stack applications, and automation tools**
-- 📊 Developing **AI-based stock market prediction models**
-- 🧠 Conducting research on **Deep Learning architectures for financial prediction**
-- 🚘 Developing a **Luxury Car Booking Full Stack Platform**
-- 🔬 Exploring **AI research, deep learning optimization, and model convergence analysis**
+- 💼 **AI/ML & Web Development Intern at [Gruhfin](https://gruhfin.com)**: building AI and backend services for a live FinTech lending platform that works with banks and NBFCs
+- 🧾 Building a **Bank Statement Intelligence / OCR engine** that extracts transactions and computes lending-risk indicators
+- 🏆 **Smart India Hackathon 2025 Finalist & Runner-Up**: ISRO problem statement (AI + satellite data + geospatial ML)
+- 📄 Two research papers **presented** at conferences: stock-price prediction (ICCICT 2026) and image captioning (MINDS 2026, IEEE)
+- 🤖 Focus areas: **LLMs, RAG, Agentic AI, deep learning for time series, and remote sensing**
+- 🌱 Currently exploring **cloud (AWS)**, **agentic systems**, and **quantitative finance**
 
 ---
 
-## 🔬 Research Work
+## 💼 Experience
 
-### 📈 Convergence Analysis of Deep Learning Architectures for Stock Market Prediction
+| Role | Organization | Highlights |
+|---|---|---|
+| AI/ML & Web Development Intern (2 stints) | **Gruhfin Services Pvt. Ltd.** | FastAPI backend services, document OCR and lending analytics, WhatsApp Business API integration, AWS deployment |
+| AI Intern (SkillsBuild, Edunet/AICTE) | **IBM** | Built *FinAI Advisor*, a RAG-based financial-literacy agent on IBM Watsonx |
+| Green Skills Program: Artificial Intelligence | **Shell × Edunet Foundation** | Satellite image analysis, AQI calculation, NER and classification models (Hugging Face) |
+| Campus Ambassador | **Acmegrade** | Reached 300+ peers and organized sessions |
 
-Conducting research on the **performance and convergence behavior of different deep learning architectures** used for financial time-series prediction.
+---
 
-This research evaluates models such as:
+## 🔬 Research
 
-- LSTM
-- BiLSTM
-- Hybrid architectures
-- Transformer-based models
+### 📈 Convergence-Aware Deep Learning Architectures for Stock Price Prediction
+*Presented at ICCICT 2026, New Delhi · revised version under submission*
 
-**Research Focus**
+A study of how **LSTM, BiLSTM, hybrid, and Transformer-based** architectures converge and perform on volatile financial time series.
 
-- Convergence speed of deep learning models
+- Convergence speed and training stability across architectures
 - Prediction accuracy comparison
-- Impact of technical indicators on model stability
-- Optimization of architectures for financial forecasting
+- Effect of technical indicators on model stability
+- Architecture choices for robust financial forecasting
 
-The goal is to **identify the most stable and accurate architecture for stock price prediction in volatile markets**.
+### 🖼 Stabilized Reinforcement Learning for Image Captioning using SE-ResNet-D
+*Presented at MINDS 2026 (IEEE), Durgapur · IEEE Xplore publication pending*
+
+An image-captioning pipeline that uses an **SE-ResNet-D** encoder and **Self-Critical Sequence Training (SCST)**, with changes that stabilize reinforcement-learning fine-tuning.
 
 ---
 
-## 🧠 Skills & Technologies
+## 🛠 Featured Projects
 
-### 💻 Programming Languages
+### 💰 FinAI Advisor: AI Financial Literacy Agent
+RAG-powered conversational agent built during my **IBM internship** with **IBM Watsonx**. It explains **UPI, digital payments, fraud awareness, and budgeting** in plain language.
+
+`IBM Watsonx` `RAG` `IBM Cloud` `LLMs`
+🔗 [Repository](https://github.com/VishveshSharma2005/IBM-Cloud-FinAI_Advisor-Agent-project)
+
+### 🧾 Bank Statement Intelligence Engine *(in progress)*
+FastAPI service that parses bank-statement PDFs, extracts transactions, and computes lending-risk indicators such as average balance, for use in a production lending workflow.
+
+`Python` `FastAPI` `OCR` `PostgreSQL` `Docker` `AWS`
+
+### 🌡 Optical-Guided Thermal Super-Resolution
+Deep learning system that **sharpens low-resolution thermal infrared imagery using high-resolution optical imagery**, producing detailed and thermally accurate temperature maps.
+
+- Multi-sensor alignment and optical-guided fusion
+- Evaluated with **PSNR, SSIM, RMSE**
+- Applications: urban heat islands, wildfire detection, precision agriculture
+
+`PyTorch` `Computer Vision` `Remote Sensing`
+🔗 [Repository](https://github.com/VishveshSharma2005/optical_guided_thermal)
+
+### 🌾 AgroCast-AI
+AI and satellite-data solution for agriculture. **Finalist at Prayatna 3.0**, a national-level hackathon.
+
+`Machine Learning` `Satellite Data` `Geospatial`
+
+### 💸 SplitSmart
+FinTech app for shared-expense management, built at **Breach: The Economania 2026** (PDEU).
+
+`FinTech` `Full Stack`
+
+### 🔄 SkillSwap Platform
+Community platform for showcasing skills and peer-to-peer knowledge exchange.
+
+`Full Stack` `Web`
+
+---
+
+## 🏆 Achievements
+
+- 🥈 **Smart India Hackathon 2025**: Finalist & Runner-Up (ISRO problem statement)
+- 🏁 **Prayatna 3.0** national-level hackathon: Finalist (2026)
+- 🔬 **Anaconda Inc. (USA)**: selected twice for 1:1 beta research sessions with AI/ML and UI/UX product teams
+- 🎖 **"Extra Ordinary Student"** award, GLS University
+- 🌐 Open source: **GSSoC 2024** and **SSoC 2024** contributor
+
+---
+
+## 🧠 Tech Stack
+
+**Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
----
+**AI / ML & GenAI**
 
-### 🌐 Web Development
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
+**Backend & Web**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
----
+**Databases & Cloud**
 
-### 🤖 AI / Machine Learning
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![ScikitLearn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
----
-
-### 🗄 Databases
-
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
----
+**Tools**
 
-### 🛠 Tools & Platforms
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![VSCode](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VishveshSharma2005&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VishveshSharma2005&layout=compact&theme=github_dark&hide_border=true" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=VishveshSharma2005&show_icons=true&theme=github_dark" />
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=VishveshSharma2005&theme=github-dark-blue" />
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VishveshSharma2005&layout=compact&theme=github_dark" />
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=VishveshSharma2005&theme=github-dark-blue&hide_border=true" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 🐍 Contribution Snake
 
-### 💰 FinAI Advisor – AI Financial Literacy Agent
-AI-powered financial assistant built during my **IBM Internship** using **IBM Watsonx AI Agent** and **RAG architecture**.
-
-The system helps users understand **UPI, fraud detection, budgeting, digital payments, and financial basics** through conversational AI.
-
-**Key Features**
-
-- Retrieval Augmented Generation (RAG)
-- Financial literacy chatbot
-- Fraud awareness and budgeting guidance
-- Built using IBM Cloud and Watsonx AI
-
-🔗 https://github.com/VishveshSharma2005/IBM-Cloud-FinAI_Advisor-Agent-project
-
----
-
-### 🌫 Ground Level O₃ & NO₂ Prediction Model
-
-Machine learning pipeline for **short-term air pollution forecasting** using meteorological and satellite data.
-
-The system predicts **surface-level ozone (O₃) and nitrogen dioxide (NO₂)** concentrations.
-
-**Key Features**
-
-- Meteorological and satellite data integration
-- Spatio-temporal feature engineering
-- Machine learning based forecasting
-- Evaluation using **RMSE, MAE, and Bias**
-
-**Use Case**
-
-Urban pollution forecasting for megacities such as **Delhi**.
-
-🔗 https://github.com/VishveshSharma2005/Ground_level_O3_No2_prediction_Model
-
----
-
-### 🌡 Optical Guided Thermal Super-Resolution
-
-Deep learning system for **enhancing low-resolution thermal infrared imagery using high-resolution optical imagery**.
-
-The approach performs **fusion-based thermal super-resolution** to produce spatially detailed and thermally accurate temperature maps.
-
-**Key Features**
-
-- Multi-sensor alignment
-- Optical-guided super-resolution
-- Thermal and spatial modality fusion
-- Evaluation using **PSNR, SSIM, RMSE**
-
-**Applications**
-
-- Urban heat island monitoring
-- Wildfire detection
-- Precision agriculture
-
-🔗 https://github.com/VishveshSharma2005/optical_guided_thermal
-
----
-
-### 🔄 SkillSwap Platform
-
-A community platform where users can **showcase their skills and exchange knowledge with others**.
-
-**Key Features**
-
-- Skill-based user profiles
-- Peer-to-peer knowledge exchange
-- Community collaboration
-- Portfolio showcasing
+<p align="center">
+  <img src="https://raw.githubusercontent.com/VishveshSharma2005/VishveshSharma2005/output/github-snake-dark.svg" />
+</p>
 
 ---
 
 ## 📌 Current Interests
 
-- Artificial Intelligence & Machine Learning  
-- Financial Technology (Fintech)  
-- Deep Learning Research  
-- Algorithmic Trading Systems  
-- AI for Environmental Monitoring  
-
----
-
-## 🌍 Connect With Me
-
-- 💼 LinkedIn: [Linkedin](https://www.linkedin.com/in/vishvesh-sharma-8a0184271/)
-- 📧 Email: sharmavishvesh3@gmail.com  
-
----
-
-## 🐍 GitHub Contribution Snake
-
-<p align="center">
-<img src="https://github.com/ankitpathak62/ankitpathak62/blob/output/github-snake-dark.svg" />
-</p>
+`Agentic AI` · `LLMs & RAG` · `FinTech` · `Quantitative Finance` · `Deep Learning Research` · `Remote Sensing & Geospatial AI` · `Cloud (AWS)`
 
 ---
 
 <p align="center">
-✨ <i>Always learning. Always building. Always exploring AI, Research, and Fintech.</i>
+✨ <i>Always learning. Always building. Always exploring AI, research, and FinTech.</i>
 </p>
