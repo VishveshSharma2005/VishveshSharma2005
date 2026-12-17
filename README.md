@@ -165,7 +165,7 @@ Community platform for showcasing skills and peer-to-peer knowledge exchange.
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/VishveshSharma2005/VishveshSharma2005/output/github-snake-dark.svg" />
+<img src="https://github.com/ankitpathak62/ankitpathak62/blob/output/github-snake-dark.svg" />
 </p>
 
 ---
